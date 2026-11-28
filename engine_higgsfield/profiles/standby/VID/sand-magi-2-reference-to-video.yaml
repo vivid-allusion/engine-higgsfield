@@ -1,7 +1,7 @@
 platform: higgsfield
 media_type: video
 endpoint: higgsfield/sand-magi-2-reference-to-video
-description: MAGI-2 — Reference to video
+description: MAGI-2 — Reference to video. Up to 10 images, 5 clips and 5 sounds.
 parameters:
   duration: 5
   resolution: "1080p"
