@@ -4,8 +4,8 @@ Engine wrapper for **Higgsfield** — images and video through one asynchronous
 request lifecycle. Uniform interface that the Image and Video Generators call
 instead of talking to the provider directly.
 
-**83 endpoints, catalogued from Higgsfield's own documentation on 2026-11-04:
-17 image and 66 video.** Their OpenAPI file lists six models and their own docs
+**84 endpoints, catalogued from Higgsfield's own documentation on 2026-11-04:
+17 image and 67 video.** Their OpenAPI file lists six models and their own docs
 call it supplementary, so the per-model pages are the source. Every entry is
 `experimental` — no call has been proved yet, and a documentation-derived
 catalogue promises nothing until one is.
