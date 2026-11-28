@@ -1,0 +1,15 @@
+platform: higgsfield
+media_type: video
+endpoint: higgsfield/sand-magi-2-reference-to-video
+description: MAGI-2 — Reference to video
+parameters:
+  duration: 5
+  resolution: "1080p"
+  aspect_ratio: "16:9"
+  generate_audio: true
+prompt_prefix: ""
+prompt_suffix: ""
+image_url_param: image_urls
+slots:
+  - video_urls
+  - audio_urls
