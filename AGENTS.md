@@ -2,9 +2,8 @@
 
 Rules for anyone changing this engine.
 
-engine-higgsfield is the Higgsfield engine that helmer-transceiver's Generators
-call. The contract it keeps is `docs/architecture/ENGINE_CONTRACT.md` on the
-Transceiver's master. `README.md` describes the interface and a run.
+engine-higgsfield is the Higgsfield engine that the Transceiver's Generators
+call. The contract it keeps is the Transceiver's engine contract. `README.md` describes the interface and a run.
 
 ## How it talks to Higgsfield
 
